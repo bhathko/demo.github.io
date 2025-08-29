@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+
+    <title>reveal.js</title>
+
+    <link rel="stylesheet" href="dist/reset.css" />
+    <link rel="stylesheet" href="dist/reveal.css" />
+    <link rel="stylesheet" href="dist/theme/white.css" />
+    <link rel="stylesheet" href="dist/utils.css" />
+
+    <!-- Theme used for syntax highlighted code -->
+    <link rel="stylesheet" href="plugin/highlight/monokai.css" />
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <section>
+          <div>
+            <canvas id="home-title" width="650"></canvas>
+          </div>
+          <div style="display: flex; justify-content: end">
+            <canvas id="home-subtitle" width="300"></canvas>
+          </div>
+        </section>
+        <section>
+          <section>
+            <canvas id="stateofjs-title" width="370"></canvas>
+          </section>
+          <section>
+            <!--  -->
+            <canvas id="stateofjs-chart-title" width="600"></canvas>
+            <a
+              href="https://2024.stateofjs.com/en-US/libraries/front-end-frameworks/"
+              target="_blank"
+            >
+              <canvas id="stateofjs-chart" width="800" height="420"> </canvas>
+            </a>
+          </section>
+        </section>
+
+        <section>
+          <section>
+            <a href="https://deepmind.google/models/gemini/" target="_blank">
+              <canvas id="gemini-title" width="700"></canvas>
+            </a>
+          </section>
+          <section>
+            <a href="https://livebench.ai/#/" target="_blank">
+              <canvas id="ai-rank-title" width="500"></canvas>
+            </a>
+          </section>
+        </section>
+        <section>
+          <section>
+            <a href="https://revealjs.com/" target="_blank">
+              <canvas id="interact-title" width="500"></canvas>
+            </a>
+          </section>
+          <section>
+            <canvas id="interact-tool-title" width="700" height="120"></canvas>
+            <div>
+              <canvas id="interact-tool-date" width="300" height="120"></canvas>
+              <canvas
+                id="interact-tool-clock"
+                width="300"
+                height="120"
+              ></canvas>
+            </div>
+          </section>
+        </section>
+        <section>
+          <div><canvas id="end-title" width="370" height="120"></canvas></div>
+          <div class="end-game"></div>
+        </section>
+      </div>
+    </div>
+
+    <script src="dist/reveal.js"></script>
+    <script src="plugin/notes/notes.js"></script>
+    <script src="plugin/markdown/markdown.js"></script>
+    <script src="plugin/highlight/highlight.js"></script>
+    <script>
+      // More info about initialization & config:
+      // - https://revealjs.com/initialization/
+      // - https://revealjs.com/config/
+      Reveal.initialize({
+        hash: true,
+
+        // Learn about plugins: https://revealjs.com/plugins/
+        plugins: [RevealMarkdown, RevealHighlight, RevealNotes],
+      });
+    </script>
+    <script src="dist/drawer.js"></script>
+    <script type="module" src="dist/end.js"></script>
+  </body>
+</html>
